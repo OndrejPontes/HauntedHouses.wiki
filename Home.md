@@ -5,8 +5,11 @@ There are ghosts with their special abilities. They can have more than just one 
 
 # Instalation\Run
 ```bash
+git clone git@github.com:OndrejPontes/HauntedHouses.git
+cd HauntedHouses/
 mvn clean install
 ```
 
+# Diagrams
 ![Class diagram](https://github.com/OndrejPontes/HauntedHouses/blob/master/classDiagram.jpg)
 ![Use Case diagram](https://github.com/OndrejPontes/HauntedHouses/blob/master/useCaseDiagram.jpg)
